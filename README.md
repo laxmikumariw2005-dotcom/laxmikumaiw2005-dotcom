@@ -48,14 +48,14 @@ I'm a Computer Science Engineering student passionate about technology, coding a
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=laxmikumariw2005-dotcom&show_icons=true&theme=radical)&theme=midnight-purple
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=laxmikumarw2005-dotcom&show_icons=true&theme=midnight-purple)
 
 ---
 
 
 ## 🏆 Top Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=laxmikumariw2005-dotcom&layout=compact&theme=radical)&theme=midnight-purple
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=laxmikumarw2005-dotcom&layout=compact&theme=midnight-purple)
 
 ## 🌟 Let's Connect!
 
