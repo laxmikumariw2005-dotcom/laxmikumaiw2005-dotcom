@@ -48,7 +48,7 @@ I'm a Computer Science Engineering student passionate about technology, coding a
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=laxmikumariw2005-dotcom&show_icons=true&theme=radical)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=laxmikumariw2005-dotcom&show_icons=true&theme=radical)&theme=midnight-purple
 
 ---
 
