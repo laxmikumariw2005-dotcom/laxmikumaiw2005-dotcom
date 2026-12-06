@@ -30,7 +30,7 @@ I'm a Computer Science Engineering student passionate about technology, coding a
 - Location: Bihar, India
 
 ---
-⭐ Thanks for visiting my profile!
+
 ---
 
 ## 🛠️ Languages & Tools
@@ -51,7 +51,6 @@ I'm a Computer Science Engineering student passionate about technology, coding a
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=laxmikumariw2005-dotcom&show_icons=true&theme=radical)
 
 ---
-## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=laxmikumariw2005-dotcom&show_icons=true&theme=radical)
 
